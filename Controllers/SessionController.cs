@@ -1,4 +1,5 @@
 ﻿using asp_net_api.Data;
+using asp_net_api.Models;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;

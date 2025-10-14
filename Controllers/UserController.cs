@@ -4,6 +4,7 @@ using System.Security.Cryptography;
 using System.Text;
 using asp_net_api.Data;
 using Microsoft.EntityFrameworkCore;
+using asp_net_api.Models;
 
 namespace asp_net_api.Controllers
 {

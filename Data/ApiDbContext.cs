@@ -1,4 +1,5 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using asp_net_api.Models;
+using Microsoft.EntityFrameworkCore;
 
 namespace asp_net_api.Data
 {

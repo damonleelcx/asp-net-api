@@ -1,4 +1,4 @@
-﻿namespace asp_net_api
+﻿namespace asp_net_api.Models
 {
     public class User
     {
